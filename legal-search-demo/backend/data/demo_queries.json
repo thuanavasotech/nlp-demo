@@ -1,0 +1,128 @@
+[
+  {
+    "query": "người bán giao hàng muộn rồi nói tại thiên tai nên không chịu phạt",
+    "relevant_ids": [
+      "AN-001"
+    ],
+    "note": "Query dùng 'thiên tai/không chịu phạt'; văn bản dùng 'sự kiện bất khả kháng/miễn trừ trách nhiệm'. Ít từ trùng nên keyword trượt, ngữ nghĩa khớp."
+  },
+  {
+    "query": "vay tiền lâu không trả còn trốn đi nơi khác sống",
+    "relevant_ids": [
+      "AN-002"
+    ],
+    "note": "Query 'trốn đi/không trả'; văn bản 'rời khỏi nơi cư trú/không thực hiện nghĩa vụ hoàn trả'. Keyword yếu, ngữ nghĩa khớp."
+  },
+  {
+    "query": "hàng xóm xây nhà lấn sang phần đất của tôi",
+    "relevant_ids": [
+      "AN-003"
+    ],
+    "note": "Query đời thường 'hàng xóm/đất của tôi'; văn bản 'thửa đất liền kề/vượt mốc giới/lấn chiếm'. Semantic thắng."
+  },
+  {
+    "query": "công ty cho nghỉ việc lúc đang mang bầu",
+    "relevant_ids": [
+      "AN-004"
+    ],
+    "note": "Query 'cho nghỉ việc/mang bầu'; văn bản 'đơn phương chấm dứt hợp đồng/lao động nữ/thời kỳ thai sản'. Keyword trượt."
+  },
+  {
+    "query": "lái xe gây tai nạn xong phóng đi mất không dừng lại",
+    "relevant_ids": [
+      "AN-005"
+    ],
+    "note": "Query 'phóng đi mất'; văn bản 'rời khỏi hiện trường/không cứu giúp người bị nạn'. Semantic khớp ý bỏ chạy."
+  },
+  {
+    "query": "vợ bị chồng đánh đập nhiều lần muốn chia tay",
+    "relevant_ids": [
+      "AN-006"
+    ],
+    "note": "Query 'đánh đập/chia tay'; văn bản 'bạo lực gia đình/ngược đãi/ly hôn'. Keyword yếu, semantic mạnh."
+  },
+  {
+    "query": "mua đồ trên mạng nhận phải hàng nhái kém chất lượng",
+    "relevant_ids": [
+      "AN-007"
+    ],
+    "note": "Query 'trên mạng/hàng nhái'; văn bản 'giao dịch điện tử/giả mạo nhãn hiệu/không đúng chất lượng cam kết'. Semantic khớp."
+  },
+  {
+    "query": "bị lừa chuyển tiền cọc xong họ chặn liên lạc mất hút",
+    "relevant_ids": [
+      "AN-008"
+    ],
+    "note": "Query 'lừa/chặn liên lạc'; văn bản 'thông tin gian dối/cắt đứt liên lạc/chiếm đoạt tài sản'. Một phần trùng (đặt cọc) nhưng ngữ nghĩa rõ hơn."
+  },
+  {
+    "query": "đang thuê nhà thì chủ đòi lại sớm hơn trong hợp đồng",
+    "relevant_ids": [
+      "AN-009"
+    ],
+    "note": "Query 'chủ đòi lại sớm'; văn bản 'bên cho thuê chấm dứt hợp đồng trước thời hạn/bàn giao lại nhà'. Semantic khớp."
+  },
+  {
+    "query": "đi làm mấy tháng liền không được trả lương",
+    "relevant_ids": [
+      "AN-010"
+    ],
+    "note": "Query 'đi làm/không được trả lương'; văn bản 'chậm chi trả tiền lương nhiều kỳ'. Phần trùng (lương) nhưng anchor là bản án sát ý nhất."
+  },
+  {
+    "query": "anh em tranh nhau căn nhà bố mẹ để lại mà không có giấy gì",
+    "relevant_ids": [
+      "AN-011"
+    ],
+    "note": "Query 'tranh nhau nhà bố mẹ để lại'; văn bản 'di sản/đồng thừa kế/chia theo pháp luật'. Keyword trượt, semantic khớp."
+  },
+  {
+    "query": "chó nhà hàng xóm thả rông cắn người phải đi viện",
+    "relevant_ids": [
+      "AN-012"
+    ],
+    "note": "Query 'chó thả rông cắn người'; văn bản 'vật nuôi/trách nhiệm bồi thường của chủ sở hữu'. Semantic khớp ý."
+  },
+  {
+    "query": "đặt cọc mua đất xong chủ đất đổi ý không bán nữa",
+    "relevant_ids": [
+      "AN-013"
+    ],
+    "note": "Query 'đổi ý không bán'; văn bản 'bên nhận đặt cọc từ chối giao kết/phạt cọc'. Một phần trùng (đặt cọc) nhưng anchor sát ý nhất."
+  },
+  {
+    "query": "vay ngân hàng mua nhà trả góp rồi không còn tiền đóng hằng tháng",
+    "relevant_ids": [
+      "AN-014"
+    ],
+    "note": "Query 'trả góp/không còn tiền đóng'; văn bản 'hợp đồng tín dụng/nợ quá hạn/xử lý tài sản bảo đảm'. Semantic khớp."
+  },
+  {
+    "query": "bị nhà nước thu hồi đất làm dự án nhưng tiền đền bù quá thấp",
+    "relevant_ids": [
+      "AN-015"
+    ],
+    "note": "Query 'đền bù quá thấp'; văn bản 'phương án bồi thường, hỗ trợ, tái định cư/đơn giá thấp hơn giá trị thực tế'. Một phần trùng (thu hồi đất) nhưng semantic khớp ý 'đền bù không thỏa đáng'."
+  },
+  {
+    "query": "ly hôn xong hai vợ chồng giành nhau nuôi đứa con nhỏ",
+    "relevant_ids": [
+      "AN-016"
+    ],
+    "note": "Query 'giành nhau nuôi con'; văn bản 'trực tiếp nuôi con/quyền lợi mọi mặt của con/cấp dưỡng'. Semantic khớp."
+  },
+  {
+    "query": "hàng xóm bịt mất lối đi duy nhất ra đường của nhà tôi",
+    "relevant_ids": [
+      "AN-017"
+    ],
+    "note": "Query 'bịt lối đi ra đường'; văn bản 'bất động sản bị vây bọc/quyền về lối đi qua'. Keyword trượt, semantic khớp."
+  },
+  {
+    "query": "quán karaoke gần nhà mở nhạc ầm ĩ cả đêm không ngủ được",
+    "relevant_ids": [
+      "AN-018"
+    ],
+    "note": "Query 'quán karaoke ầm ĩ cả đêm'; văn bản 'gây ô nhiễm tiếng ồn vượt quy chuẩn/chấm dứt hành vi'. Semantic khớp."
+  }
+]

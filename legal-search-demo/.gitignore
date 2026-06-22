@@ -1,0 +1,25 @@
+# Secrets — never commit API keys
+.env
+*.env
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/.venv/
+.venv/
+
+# Generated dense index (rebuild with: python build_index.py)
+backend/data/index.npz
+
+# Hugging Face / model caches
+.cache/
+
+# Node / frontend (added in step 8)
+node_modules/
+frontend/build/
+frontend/.svelte-kit/
+
+# OS
+.DS_Store

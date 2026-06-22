@@ -1,0 +1,9 @@
+**/__pycache__/
+**/*.pyc
+backend/.venv/
+backend/data/index.npz
+frontend/node_modules/
+frontend/build/
+frontend/.svelte-kit/
+.git/
+.DS_Store
